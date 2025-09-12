@@ -1,0 +1,112 @@
+.minimap-raw {
+    /* background-color: rgba(0, 128, 0, 0.3); */
+    display: none;
+}
+
+.minimap {
+    /* background-color: rgba(255, 0, 0, 0.3); */
+}
+
+.meters {
+    position: absolute;
+    font-size: 1em;
+    bottom: 23%;
+    right: 2%;
+    color: rgba(255, 255, 255, 1.0);
+    text-shadow: 0 0 0.1em rgba(255, 255, 255, 1.0);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    float: right;
+}
+
+.waypoint {
+    position: absolute;
+    font-size: 1.2em;
+    top: 2%;
+    left: 2%;
+    color: rgba(255, 255, 255, 1.0);
+    text-shadow: 0 0 0.1em rgba(255, 255, 255, 1.0);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    float: left;
+}
+
+.speed {
+    position: absolute;
+    font-size: 1.5em;
+    bottom: 11%;
+    right: 2%;
+    color: rgba(255, 255, 255, 1.0);
+    text-shadow: 0 0 0.1em rgba(255, 255, 255, 1.0);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    float: right;
+}
+
+.fuel {
+    position: absolute;
+    height: 90%;
+    width: 1em;
+    margin-left: 0.6em;
+
+    background: rgba(255, 255, 255, 0.02);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    filter: blur(0px);
+    -webkit-backdrop-filter: blur(0.8px);
+    border: 1px solid rgba(255, 255, 255, 0.01);
+}
+
+@keyframes fuelTransition {
+    0% {
+        background-color: rgba(0, 168, 0, 0.5);
+        box-shadow: inset 0 0 0.5em rgba(0, 255, 0, 0.5);
+    }
+    50% {
+        background-color: rgba(0, 128, 0, 0.5);
+        box-shadow: inset 0 0 0.5em rgba(0, 168, 0, 0.5);
+    }
+    100% {
+        background-color: rgba(0, 168, 0, 0.5);
+        box-shadow: inset 0 0 0.5em rgba(0, 255, 0, 0.5);
+    }
+}
+
+.fuel-progress {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    animation: fuelTransition 3s infinite;
+}
+
+.battery {
+    position: absolute;
+    height: 90%;
+    width: 1em;
+    margin-left: 0.6em;
+
+    background: rgba(255, 255, 255, 0.02);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    filter: blur(0px);
+    -webkit-backdrop-filter: blur(0.8px);
+    border: 1px solid rgba(255, 255, 255, 0.01);
+}
+
+@keyframes batteryTransition {
+    0% {
+        background-color: rgba(0, 168, 168, 0.5);
+        box-shadow: inset 0 0 0.5em rgba(0, 255, 255, 0.5);
+    }
+    50% {
+        background-color: rgba(0, 128, 128, 0.5);
+        box-shadow: inset 0 0 0.5em rgba(0, 168, 168, 0.5);
+    }
+    100% {
+        background-color: rgba(0, 168, 168, 0.5);
+        box-shadow: inset 0 0 0.5em rgba(0, 255, 255, 0.5);
+    }
+}
+
+.battery-progress {
+    position: absolute;
+    bottom: 0;
+    height: 100%;
+    width: 100%;
+    animation: batteryTransition 3s infinite;
+}

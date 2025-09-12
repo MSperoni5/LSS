@@ -1,0 +1,9 @@
+/artifacts/
+/cache/
+/db/
+/txData/
+/resources/\[addons\]/
+/resources/\[scripts\]/\[rework\]/brinley-animation/
+/server.cfg
+/.replxx_history
+/imgui.ini

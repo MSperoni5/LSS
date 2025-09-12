@@ -1,0 +1,1 @@
+"C:\Users\matteo.speroni\Desktop\LSS\artifacts\FXServer.exe"

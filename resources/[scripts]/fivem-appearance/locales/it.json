@@ -1,0 +1,141 @@
+{
+  "modal": {
+    "save": {
+      "title": "Salva personalizzazione",
+      "description": "Tutte le modifiche verranno salvate"
+    },
+    "exit": {
+      "title": "Esci dalla personalizzazione",
+      "description": "Nessuna modifica verrà salvata"
+    },
+    "accept": "Sì",
+    "decline": "No"
+  },
+  "ped": {
+    "title": "Personaggio",
+    "model": "Modello"
+  },
+  "headBlend": {
+    "title": "Ereditarietà",
+    "shape": {
+      "title": "Volto",
+      "firstOption": "Padre",
+      "secondOption": "Madre",
+      "mix": "Misto"
+    },
+    "skin": {
+      "title": "Pelle",
+      "firstOption": "Padre",
+      "secondOption": "Madre",
+      "mix": "Misto"
+    }
+  },
+  "faceFeatures": {
+    "title": "Caratteristiche del volto",
+    "nose": {
+      "title": "Naso",
+      "width": "Larghezza",
+      "height": "Altezza",
+      "size": "Dimensione",
+      "boneHeight": "Altezza dell'osso",
+      "boneTwist": "Rotazione dell'osso",
+      "peakHeight": "Altezza della punta"
+    },
+    "eyebrows": {
+      "title": "Sopracciglia",
+      "height": "Altezza",
+      "depth": "Profondità"
+    },
+    "cheeks": {
+      "title": "Guance",
+      "boneHeight": "Altezza dell'osso",
+      "boneWidth": "Larghezza dell'osso",
+      "width": "Larghezza"
+    },
+    "eyesAndMouth": {
+      "title": "Occhi e bocca",
+      "eyesOpening": "Apertura occhi",
+      "lipsThickness": "Spessore labbra"
+    },
+    "jaw": {
+      "title": "Mascella",
+      "width": "Larghezza",
+      "size": "Dimensione"
+    },
+    "chin": {
+      "title": "Mento",
+      "lowering": "Abbassamento",
+      "length": "Lunghezza",
+      "size": "Dimensione",
+      "hole": "Dimensione del foro"
+    },
+    "neck": {
+      "title": "Collo",
+      "thickness": "Spessore"
+    }
+  },
+  "headOverlays": {
+    "title": "Aspetto",
+    "hair": {
+      "title": "Capelli",
+      "style": "Stile",
+      "color": "Colore",
+      "highlight": "Meches", 
+      "fade": "Sfumatura"
+    },
+    "opacity": "Opacità",
+    "style": "Stile",
+    "color": "Colore",
+    "blemishes": "Imperfezioni",
+    "beard": "Barba",
+    "eyebrows": "Sopracciglia",
+    "ageing": "Invecchiamento",
+    "makeUp": "Trucco",
+    "blush": "Fard",
+    "complexion": "Carnagione",
+    "sunDamage": "Danni da sole",
+    "lipstick": "Rossetto",
+    "moleAndFreckles": "Nei e lentiggini",
+    "chestHair": "Peli sul petto",
+    "bodyBlemishes": "Imperfezioni del corpo",
+    "eyeColor": "Colore degli occhi"
+  },
+  "components": {
+    "title": "Vestiti",
+    "drawable": "Disegnabile",
+    "texture": "Trama",
+    "mask": "Maschera",
+    "upperBody": "Mani",
+    "lowerBody": "Gambe",
+    "bags": "Borse e paracadute",
+    "shoes": "Scarpe",
+    "scarfAndChains": "Sciarpe e catene",
+    "shirt": "Camicia",
+    "bodyArmor": "Armatura",
+    "decals": "Decalcomanie",
+    "jackets": "Giacche"
+  },
+  "props": {
+    "title": "Accessori",
+    "drawable": "Disegnabile",
+    "texture": "Trama",
+    "hats": "Cappelli ed elmetti",
+    "glasses": "Occhiali",
+    "ear": "Orecchio",
+    "watches": "Orologi",
+    "bracelets": "Braccialetti"
+  }, 
+  "tattoos": {
+    "title": "Tatuaggi",
+    "items": {
+      "ZONE_TORSO": "Torace",
+      "ZONE_HEAD": "Testa",
+      "ZONE_LEFT_ARM": "Braccio sinistro",
+      "ZONE_RIGHT_ARM": "Braccio destro",
+      "ZONE_LEFT_LEG": "Gamba sinistra",
+      "ZONE_RIGHT_LEG": "Gamba destra"
+    },
+    "apply": "Applica", 
+    "delete": "Elimina"
+  }
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="minimap-raw">
+            <div class="minimap">
+                <div class="meters"></div>
+                <div class="waypoint">
+                    <i id="arrow" class="fas fa-map-marker-alt"></i>
+                    <span class="distance"></span>
+                </div>
+                <div class="speed"></div>
+            </div>
+            <div class="fuel">
+                <div class="fuel-progress"></div>
+            </div>
+            <div class="battery">
+                <div class="battery-progress"></div>
+            </div>
+        </div>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>
